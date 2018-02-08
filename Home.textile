@@ -1,0 +1,38 @@
+**exe 2**
+
+Nella creazione del mobile ho modellato le diverse componenti in diversi file per poi riunirle in un'unico. Il montaggio avviene principalmente attraverso degli incastri mentre le componenti di fissaggio servono unicamente per sostenere le mensole centrali e le due ante frontali del mobile.
+
+## Per creare il sostegno della base del mobile ho creato un parallelepipedo di base inserendone le dimensioni corrette da cui ho estruso degli altri parallelepipedi alle estremità, successivamente ho duplicato e ruotato il modello di base.
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2012.50.43.png!
+
+##2 Per creare la base ho ricreato il parallelepipedo nella cui superficie ho inserito dei loop per creare un foro circolare.
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2013.29.47.png!
+
+##3 Formato le mensole centrali creando un parallelepipedo a cui ho impostato le dimensioni ed ho estruso internamente i due angoli posteriori.
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2013.05.14.png!
+
+##4 Ho ricreato i tre telai che sostengono la parte superiore del mobile sempre con la formazione del parallelepipedo in cui ho estruso le diverse facce. per la creazione dei buchi per il fissaggio delle mensole ho inserito dei loop sulla superficie che successivamente ho estruso.
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2017.14.47.png!
+
+##5 Creato un parallelepipedo a cui ho aggiunto dei loop e estruso dei punti per poter creare i rilievi della parete esterna
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-08%20alle%2015.30.45.png!
+
+##6 Procedimenti simili ai precedenti
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2017.11.21.png!
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2017.13.11.png!
+
+##7 Creati dei parallelepipedi a cui ho estruso delle parti, aggiunto dei loop e utilizzato il crease per ottenere le giuste angolazioni degli spigoli delle figure.
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-07%20alle%2017.16.49.png!
+
+##8 Importato tutte le varie componenti create in un'unico file. 
+
+!https://github.com/riccardobernardis/labmod17_ex2/blob/master/img/tutorial/Schermata%202018-02-08%20alle%2012.02.10.png!
+
